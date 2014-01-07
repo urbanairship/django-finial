@@ -1,4 +1,5 @@
 from django.contrib.auth.models import User
+from django.db import transaction
 
 from finial.models import UserTemplateOverride
 
@@ -11,6 +12,7 @@ def user_has_override(user, override_name):
     return False
 
 
+@transaction.commit_on_success
 def add_flag_to_all_users(flag, silent=False, batch_size=1000):
     users_without_override = User.objects.exclude(
         tmpl_overrides__override_name=flag
@@ -49,6 +51,7 @@ def add_flag_to_all_users(flag, silent=False, batch_size=1000):
     UserTemplateOverride.objects.bulk_create(records_to_create)
 
 
+@transaction.commit_on_success
 def remove_flag_from_all_users(flag, silent=False):
     overrides = UserTemplateOverride.objects.filter(name=flag)
 

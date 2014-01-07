@@ -54,9 +54,6 @@ class Command(BaseCommand):
                 batch_size=batch_size
             )
         elif remove:
-            remove_flag_from_all_users(
-                flag_name,
-                silent=silent,
-            )
+            remove_flag_from_all_users(flag_name, silent=silent)
         else:
             raise CommandError("Must use either --add or --remove")

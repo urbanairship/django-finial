@@ -11,23 +11,27 @@ class Command(BaseCommand):
 
     option_list = (
         BaseCommand.option_list + (
-            make_option('--remove',
+            make_option(
+                '--remove',
                 action='store_true',
                 dest='remove',
                 default=False,
                 help='Remove flag from all users'
             ),
-            make_option('--add',
+            make_option(
+                '--add',
                 action='store_true',
                 dest='add',
                 default=False,
                 help='Add flag from all users'
             ),
-            make_option('--batch-size',
+            make_option(
+                '--batch-size',
                 dest='batch_size',
                 default=1000,
             ),
-            make_option('--silent',
+            make_option(
+                '--silent',
                 action='store_true',
                 dest='silent',
                 default=False,

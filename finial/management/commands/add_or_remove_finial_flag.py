@@ -7,7 +7,7 @@ from finial.util import add_flag_to_all_users, remove_flag_from_all_users
 
 class Command(BaseCommand):
     args = 'flag_name'
-    help = 'Adds a finial flag to all known users.'
+    help = 'Adds or removes a finial flag to all known users.'
 
     option_list = (
         BaseCommand.option_list + (

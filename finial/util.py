@@ -24,7 +24,7 @@ def add_flag_to_all_users(flag, silent=False, batch_size=1000):
     if not silent:
         response = raw_input(
             "Adding override %s to %s users "
-            "(%s users already have override: (Y/N)" % (
+            "(%s users already have override): (Y/N)" % (
                 flag,
                 users_without_override.count(),
                 users_with_override.count()
@@ -57,7 +57,7 @@ def remove_flag_from_all_users(flag, silent=False):
 
     if not silent:
         response = raw_input(
-            "Removing override %s from %s users" % (
+            "Removing override %s from %s users: (Y/N)" % (
                 flag,
                 overrides.count()
             )

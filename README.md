@@ -2,6 +2,7 @@ django-finial
 =============
 
 [![No Maintenance Intended](http://unmaintained.tech/badge.svg)](http://unmaintained.tech/)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fdjango-finial.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fdjango-finial?ref=badge_shield)
 
 Hierarchical template overriding on a per request basis.
 
@@ -345,3 +346,7 @@ Consider the following template code (note: this is mean to always be rendered f
 
 This way, javascript gets a string which it can parse using a JSON parser to get a list of override_names (in priority order),
 and can make the appropriate choices with which functions to include/run, or templates to render.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fdjango-finial.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fdjango-finial?ref=badge_large)
